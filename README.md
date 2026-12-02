@@ -12,7 +12,7 @@ PSR-compliant PHP client for the [Zammad](https://zammad.com) REST API. PHP 8.1+
 
 The [features roadmap](https://github.com/zammad/zammad-api-client-ruby/blob/master/ROADMAP.md),
 shared with the Ruby client and kept in its repository, shows what each client covers and
-what users have asked for.
+what is coming.
 
 ## Quick Start
 
