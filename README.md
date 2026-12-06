@@ -10,10 +10,6 @@ PSR-compliant PHP client for the [Zammad](https://zammad.com) REST API. PHP 8.1+
 [Report a bug](https://github.com/zammad/zammad-api-client-php/issues/new?template=v3-feedback.yml&labels=Zammad+API+Client+v3) ·
 [Start a discussion](https://github.com/zammad/zammad-api-client-php/discussions)
 
-The [features roadmap](https://github.com/zammad/zammad-api-client-ruby/blob/master/ROADMAP.md),
-shared with the Ruby client and kept in its repository, shows what each client covers and
-what is coming.
-
 ## Quick Start
 
 **1. Install** via [Composer](https://getcomposer.org/) (published on [Packagist](https://packagist.org/packages/zammad/zammad-api-client-php)):
