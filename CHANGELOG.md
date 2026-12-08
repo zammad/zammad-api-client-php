@@ -1,5 +1,10 @@
 # Changelog
 
+## [3.2.2] — 2026-12-08
+
+### Fixed
+- Hydrating a ticket article no longer throws a `TypeError` when time accounting is on. Zammad returns `time_unit` as a decimal string (e.g. `"15.0"`), which is now converted to `float`. Required float fields that are missing or not numeric throw a `RuntimeException` ([#196](https://github.com/zammad/zammad-api-client-php/pull/196))
+
 ## [3.2.1] — 2026-11-09
 
 ### Added
